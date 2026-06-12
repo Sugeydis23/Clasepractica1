@@ -1,2 +1,2 @@
-repositorio de luisa Paniagua 
+REPOSITORIO DE LUISA PANIAGUA 
 bienvenido 
